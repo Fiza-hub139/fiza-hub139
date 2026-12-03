@@ -15,7 +15,7 @@
 </h3>
 
 <p align="center">
-  <strong>JavaScript</strong> &nbsp;•&nbsp; <strong>Founder, TECH IT Community</strong>
+  <strong>Python</strong> &nbsp;•&nbsp; <strong>JavaScript</strong> &nbsp;•&nbsp; <strong>Founder, TECH IT Community</strong>
 </p>
 
 <p align="center">
@@ -181,13 +181,13 @@ I'm an AI and Software Engineer passionate about building scalable web applicati
 I'm always happy to connect with software engineers, developers, designers, AI enthusiasts, and people building useful technology.
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:fiza38846@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://linkedin.com/in/your-username">
+  <a href="https://linkedin.com/in/dev-fiza">
     <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://instagram.com/your-username">
+  <a href="https://instagram.com/fizaarif139">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="https://facebook.com/your-username">
@@ -197,7 +197,7 @@ I'm always happy to connect with software engineers, developers, designers, AI e
 
 ---
 
-<h3 align="center">💙 Empowering Through Skills | Innovating Through Technology</h3>
+<h3 align="center">💙 Empowering Through Skills 🩵 | Innovating Through Technology</h3>
 
 <p align="center">
   <i>"Great things are built when creativity meets technology."</i>
