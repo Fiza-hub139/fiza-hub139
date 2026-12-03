@@ -23,10 +23,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/fiza-hub139">
     <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://linkedin.com/in/your-username">
+  <a href="https://linkedin.com/in/dev-fiza">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <img src="https://img.shields.io/badge/Focus-Software%20%26%20AI-00D9FF?style=for-the-badge" alt="Software and AI"/>
@@ -190,7 +190,7 @@ I'm always happy to connect with software engineers, developers, designers, AI e
   <a href="https://instagram.com/fizaarif139">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://facebook.com/your-username">
+  <a href="https://www.facebook.com/profile.php?id=61594668668461">
     <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
 </p>
